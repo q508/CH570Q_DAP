@@ -1,0 +1,18 @@
+# MounRiver Studio build output
+obj/
+*.o
+*.d
+*.elf
+*.map
+*.lst
+
+# IDE workspace state (machine-specific paths)
+.mrs/
+.settings/
+.vscode/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
